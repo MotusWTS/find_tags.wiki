@@ -8,8 +8,9 @@ where OPTIONS are described below, and
    TAG_DATABASE is equivalent to `--tag_database TAG_DATABASE`                                                        
    OUTPUT_DB is equivalent to `--output_db OUTPUT_DB`                                                                 
    INPUT_FILE is equivalent to `--input_file INPUT_FILE`                                                              
-
-  --help                                     print help                                                            
+|Option|Description|
+|---|---|
+|  --help|                                     print help   |                                                         
   -f [ --default_freq ] arg (=166.376)        the default antenna frequency, in MHz.  Although input data files contai
                                               frequency-setting records, this option can be used to set the frequency 
                                               when processing a fragment of an input file that doesn't contain an     
